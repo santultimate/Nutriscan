@@ -40,7 +40,7 @@ NutriScan est une application mobile Flutter innovante qui transforme votre smar
 ### Installation
 ```bash
 # Cloner le repository
-git clone https://github.com/votre-username/nutriscan.git
+git clone https://github.com/santultimate/nutriscan.git
 cd nutriscan
 
 # Installer les dépendances
@@ -148,7 +148,7 @@ Ce projet est sous licence MIT. Voir le fichier [LICENSE](LICENSE) pour plus de 
 
 - **Email** : support@nutriscan.app
 - **Site web** : https://nutriscan.app
-- **Issues** : [GitHub Issues](https://github.com/votre-username/nutriscan/issues)
+- **Issues** : [GitHub Issues](https://github.com/santultimate/nutriscan/issues)
 
 ## 🙏 Remerciements
 
@@ -168,7 +168,7 @@ Ce projet est sous licence MIT. Voir le fichier [LICENSE](LICENSE) pour plus de 
 
 ---
 
-**Développé avec ❤️ par [Votre Nom]**
+**Développé avec ❤️ par Santultimate**
 
-[![GitHub stars](https://img.shields.io/github/stars/votre-username/nutriscan.svg?style=social&label=Star)](https://github.com/votre-username/nutriscan)
-[![GitHub forks](https://img.shields.io/github/forks/votre-username/nutriscan.svg?style=social&label=Fork)](https://github.com/votre-username/nutriscan/fork) 
+[![GitHub stars](https://img.shields.io/github/stars/santultimate/nutriscan.svg?style=social&label=Star)](https://github.com/santultimate/nutriscan)
+[![GitHub forks](https://img.shields.io/github/forks/santultimate/nutriscan.svg?style=social&label=Fork)](https://github.com/santultimate/nutriscan/fork) 
